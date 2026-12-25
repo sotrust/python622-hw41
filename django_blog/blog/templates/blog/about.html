@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title }} — {{ project }}</title>
+</head>
+<body>
+    <nav><a href="/">Главная</a> · О проекте</nav>
+    <main>
+        <h1>{{ title }}</h1>
+        <p>«{{ project }}» — учебный блог группы Python 622. Автор — {{ author }}.</p>
+        <p>Здесь я учусь связывать адреса страниц с функциями Python и HTML-шаблонами.</p>
+        <hr>
+        <h2>Как устроен блог</h2>
+        <ul>
+            <li>{{ tools.framework }} выбирает функцию для каждого адреса.</li>
+            <li>{{ tools.templates }} подставляет данные в HTML.</li>
+            <li>{{ tools.settings }} читает настройки из файла <code>.env</code>.</li>
+        </ul>
+    </main>
+</body>
+</html>
