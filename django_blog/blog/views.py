@@ -5,7 +5,7 @@ def index(request):
     context = {
         "title": "Заметки о Python",
         "description": "В этом блоге я разбираю задачи из курса Python 622 на коротких примерах.",
-        "author": {"name": "sotrust", "role": "студент Академии TOP"},
+        "author": {"name": "Владимир", "role": "студент Академии TOP"},
         "topic": "Как Django находит нужную страницу",
         "text": (
             "Когда я открываю /about/, Django ищет путь about/ в config/urls.py "
@@ -20,7 +20,7 @@ def about(request):
     context = {
         "title": "О проекте",
         "project": "Заметки о Python",
-        "author": "sotrust",
+        "author": "Владимир",
         "tools": {
             "framework": "Django",
             "templates": "Django Template Language",
